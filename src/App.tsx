@@ -153,11 +153,11 @@ export default function App() {
                   <div className="w-10 h-10 bg-[#8B11B1] flex items-center justify-center">
                      <span className="text-white font-black text-xs">ACP</span>
                   </div>
-                  <span className="text-2xl font-black text-[#1e2a4a] tracking-tight">Anglican Church</span>
+                  <span className="text-2xl font-black text-[#1e2a4a] tracking-tight">Harvest House Christian Center</span>
                 </div>
                 <p className="text-sm font-medium leading-relaxed">
-                  1508 Derry Street,<br/>
-                  Harrisburg, PA 17104
+                  Lagos NG, 12k Ismail Est, Maryland,<br/>
+                  Idiroko 100211, Lagos
                 </p>
               </div>
 
